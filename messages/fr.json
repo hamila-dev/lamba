@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Lamba · Rencontre. Construis.",
+    "description": "Tape ta carte Lamba sur n'importe quel téléphone. Ton profil s'ouvre, sans application, et Lamba se souvient où vous vous êtes rencontrés."
+  },
+  "lang": {
+    "fr": "Français",
+    "ar": "العربية",
+    "en": "English",
+    "switch": "Langue",
+    "short": {
+      "fr": "FR",
+      "ar": "AR",
+      "en": "EN"
+    }
+  },
+  "nav": {
+    "menu": "Menu",
+    "close": "Fermer",
+    "how": "Comment ça marche",
+    "pricing": "Prix",
+    "teams": "Équipes et événements",
+    "faq": "Questions",
+    "order": "Commander la carte",
+    "login": "Se connecter",
+    "home": "Accueil Lamba",
+    "signup": "Profil gratuit",
+    "signupLong": "Créer mon profil gratuit"
+  },
+  "footer": {
+    "tagline": "Chaque projet commence par une rencontre.",
+    "product": "Produit",
+    "legal": "Informations légales",
+    "terms": "Conditions d'utilisation",
+    "privacy": "Confidentialité",
+    "sales": "Conditions de vente",
+    "notice": "Mentions légales",
+    "seller": "Lamba, entreprise en cours d'immatriculation en Tunisie. Les informations du vendeur sont dans les mentions légales."
+  },
+  "profile": {
+    "lookingFor": "Ce que je cherche",
+    "saveContact": "Enregistrer le contact",
+    "sendDetailsTo": "Envoyer mes coordonnées à {name}",
+    "call": "Appeler",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail"
+  },
+  "home": {
+    "title": "Rencontre. Construis.",
+    "lead": "Pose ta carte sur n'importe quel téléphone. Ton profil s'ouvre, sans application, et Lamba se souvient d'où vous vous êtes rencontrés.",
+    "order": "Commander",
+    "seeLive": "Voir un profil en vrai",
+    "you": "Toi",
+    "connectedWith": "Connecté avec {name}",
+    "storyTitle": "Comment marche un tap",
+    "storyLead": "Quatre étapes, de la poignée de main au vrai suivi.",
+    "step1": "Tap",
+    "step1Body": "Pose ta carte sur son téléphone. Ton profil s'ouvre dans son navigateur, sans application.",
+    "step2": "Enregistre",
+    "step2Body": "Il enregistre ton contact en un tap, et peut t'envoyer ses coordonnées en retour.",
+    "step3": "Retiens où",
+    "step3Body": "Lamba note la date. Tu choisis le lieu en un tap : un stand, un événement, un café.",
+    "step4": "Fais le suivi",
+    "step4Body": "Tes connexions gardent qui, quand et où. Un tap. Un vrai suivi.",
+    "stageWhere": "Où vous êtes-vous rencontrés ?",
+    "stagePlaces": "Salon des startups · Café · Bureau",
+    "progress": "Étape {n} sur 4",
+    "langTitle": "Ton profil, en trois langues",
+    "langLead": "Ton rôle, ta ville et ce que tu cherches changent de langue tout seuls. Tes propres phrases restent comme tu les as écrites, sauf si tu ajoutes une version.",
+    "langRtl": "L'arabe se lit de droite à gauche, comme il faut.",
+    "rememberTitle": "Elle se souvient d'où vous vous êtes rencontrés",
+    "rememberBody": "Chaque tap note la date. Tu ajoutes le lieu en un tap. Aucune autre carte ne le fait pour toi.",
+    "shareBackTitle": "Le retour de coordonnées est gratuit",
+    "shareBackBody": "Les gens que tu rencontres peuvent t'envoyer leurs coordonnées. Gratuit pour tous, avec leur accord.",
+    "foreverTitle": "La carte ne s'arrête jamais",
+    "foreverBody": "Toi seul peux la désactiver, si tu la perds.",
+    "faqAll": "Toutes les questions",
+    "freeCta": "Créer mon profil gratuit",
+    "freeNote": "Le profil est gratuit, avec ou sans carte.",
+    "freeTitle": "Ton profil Lamba est gratuit",
+    "freeLead": "Pas besoin de carte pour commencer. Choisis ton adresse, remplis ton profil, partage-le par lien ou QR code. La carte vient quand tu veux.",
+    "freeLabel": "Ton adresse",
+    "freePlaceholder": "ton-nom",
+    "freeSubmit": "Réserver mon adresse",
+    "freeAfter": "Un e-mail suffit. Pas de mot de passe, pas d'abonnement.",
+    "seePricing": "Voir les prix",
+    "langCarousel": "Le profil de Sami en trois langues",
+    "langPrev": "Langue précédente",
+    "langNext": "Langue suivante",
+    "promisesTitle": "Ce que ta carte fait après le tap",
+    "promisesLead": "Une carte de visite s'oublie dans une poche. Lamba garde la rencontre.",
+    "moreTitle": "Pour toi, ou pour toute ton équipe",
+    "morePriceTitle": "Prix",
+    "morePriceBody": "Un prix publié, payé une seule fois. Le profil reste gratuit, avec ou sans carte.",
+    "morePriceLink": "Voir les prix",
+    "moreTeamsTitle": "Équipes et événements",
+    "moreTeamsBody": "Des cartes pour ton équipe, des badges pour ton événement, un code membre pour ton association.",
+    "moreTeamsLink": "Découvrir l'offre équipes"
+  },
+  "faq": {
+    "title": "Questions",
+    "items": {
+      "app": {
+        "q": "L'autre personne a-t-elle besoin d'une application ?",
+        "a": "Non. Le tap ouvre une page web dans son navigateur. Les téléphones sans NFC scannent le QR code au dos de la carte."
+      },
+      "phones": {
+        "q": "Quels téléphones lisent la carte ?",
+        "a": "L'iPhone XS et plus récents, et la plupart des Android avec le NFC activé. Sur Android, le NFC est souvent dans les réglages rapides."
+      },
+      "subscription": {
+        "q": "Y a-t-il un abonnement ?",
+        "a": "Non. Tu paies la carte une fois et elle continue de marcher. Toi seul peux la désactiver."
+      },
+      "lost": {
+        "q": "Et si je perds ma carte ?",
+        "a": "Désactive-la depuis ton espace en un tap. Plus personne ne peut ouvrir ton profil avec. Commande une nouvelle carte et relie-la au même profil."
+      }
+    }
+  }
+}

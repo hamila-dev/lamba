@@ -1,0 +1,121 @@
+{
+  "meta": {
+    "title": "Lamba · Meet people. Make things.",
+    "description": "Tap your Lamba card on any phone. Your profile opens, no app, and Lamba remembers where you met."
+  },
+  "lang": {
+    "fr": "Français",
+    "ar": "العربية",
+    "en": "English",
+    "switch": "Language",
+    "short": {
+      "fr": "FR",
+      "ar": "AR",
+      "en": "EN"
+    }
+  },
+  "nav": {
+    "menu": "Menu",
+    "close": "Close",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "teams": "Teams and events",
+    "faq": "FAQ",
+    "order": "Order card",
+    "login": "Log in",
+    "home": "Lamba home",
+    "signup": "Free profile",
+    "signupLong": "Create my free profile"
+  },
+  "footer": {
+    "tagline": "Every project starts with an introduction.",
+    "product": "Product",
+    "legal": "Legal",
+    "terms": "Terms of use",
+    "privacy": "Privacy",
+    "sales": "Terms of sale",
+    "notice": "Legal notice",
+    "seller": "Lamba, a business being registered in Tunisia. Seller details are in the legal notice."
+  },
+  "profile": {
+    "lookingFor": "What I'm looking for",
+    "saveContact": "Save contact",
+    "sendDetailsTo": "Send my details to {name}",
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "email": "Email"
+  },
+  "home": {
+    "title": "Meet people. Make things.",
+    "lead": "Tap your card on any phone. Your profile opens, no app, and Lamba remembers where you met.",
+    "order": "Order card",
+    "seeLive": "See a live profile",
+    "you": "You",
+    "connectedWith": "Connected with {name}",
+    "storyTitle": "How a tap works",
+    "storyLead": "Four steps, from a handshake to a real follow-up.",
+    "step1": "Tap",
+    "step1Body": "Hold your card to their phone. Your profile opens in their browser, no app.",
+    "step2": "Save",
+    "step2Body": "They save your contact in one tap, and can send their details back.",
+    "step3": "Remember where",
+    "step3Body": "Lamba logs the date. You pick the place in one tap: a stand, an event, a café.",
+    "step4": "Follow up",
+    "step4Body": "Your connections keep who, when and where. Follow up for real.",
+    "stageWhere": "Where did you meet?",
+    "stagePlaces": "Startup Fair · Café · Office",
+    "progress": "Step {n} of 4",
+    "langTitle": "Your profile, in three languages",
+    "langLead": "Your role, city and what you're looking for switch on their own. Your own sentences stay as you wrote them, unless you add a version.",
+    "langRtl": "Arabic reads right to left, done properly.",
+    "rememberTitle": "It remembers where you met",
+    "rememberBody": "Every tap logs the date. You add the place in one tap. No other card does this for you.",
+    "shareBackTitle": "The share-back is free",
+    "shareBackBody": "The people you meet can send you their details. Free for everyone, with their consent.",
+    "foreverTitle": "The card never stops working",
+    "foreverBody": "Only you can switch it off, if you lose it.",
+    "faqAll": "All questions",
+    "freeCta": "Create my free profile",
+    "freeNote": "The profile is free, with or without a card.",
+    "freeTitle": "Your Lamba profile is free",
+    "freeLead": "You don't need a card to start. Pick your address, fill in your profile, share it by link or QR code. The card comes whenever you want.",
+    "freeLabel": "Your address",
+    "freePlaceholder": "your-name",
+    "freeSubmit": "Claim my address",
+    "freeAfter": "Just an email. No password, no subscription.",
+    "seePricing": "See pricing",
+    "langCarousel": "Sami's profile in three languages",
+    "langPrev": "Previous language",
+    "langNext": "Next language",
+    "promisesTitle": "What your card does after the tap",
+    "promisesLead": "A business card gets lost in a pocket. Lamba keeps the meeting.",
+    "moreTitle": "For you, or for your whole team",
+    "morePriceTitle": "Pricing",
+    "morePriceBody": "One published price, paid once. The profile stays free, with or without a card.",
+    "morePriceLink": "See pricing",
+    "moreTeamsTitle": "Teams and events",
+    "moreTeamsBody": "Cards for your team, badges for your event, a member code for your association.",
+    "moreTeamsLink": "See the team offer"
+  },
+  "faq": {
+    "title": "Questions",
+    "items": {
+      "app": {
+        "q": "Does the other person need an app?",
+        "a": "No. The tap opens a web page in their browser. Phones without NFC scan the QR code on the back of the card."
+      },
+      "phones": {
+        "q": "Which phones read the card?",
+        "a": "iPhone XS and later, and most Android phones with NFC switched on. On Android, NFC is often in the quick settings."
+      },
+      "subscription": {
+        "q": "Is there a subscription?",
+        "a": "No. You pay the card once and it keeps working. Only you can switch it off."
+      },
+      "lost": {
+        "q": "What if I lose my card?",
+        "a": "Switch it off from your space in one tap. Nobody can open your profile with it any more. Order a new card and link it to the same profile."
+      }
+    }
+  }
+}

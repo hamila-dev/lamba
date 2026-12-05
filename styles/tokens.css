@@ -1,0 +1,70 @@
+/* Design tokens: colours (Day and Night), spacing, radius, shadows, type. */
+:root {
+  --brand-graphite: #1C1B1A;
+  --brand-lamp: #EBA43B;
+  --brand-cloud: #F5F3EF;
+  --brand-paper: #FFFFFF;
+  --brand-stone: #6B675F;
+  --brand-ash: #A39E94;
+  --surface: #FFFFFF;
+  --surface-sunken: #F5F3EF;
+  --surface-raised: #FFFFFF;
+  --ink: #1C1B1A;
+  --ink-muted: #6B675F;
+  --line: #E4E1DA;
+  --line-strong: #8C877E;
+  --glow: #EBA43B;
+  --glow-edge: #8A5A10;
+  --on-glow: #1C1B1A;
+  --filament: #8A5A10;
+  --halo: #FBEBCF;
+  --positive: #17707F;
+  --critical: #B3402C;
+  --focus: #1C1B1A;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --ratio-card: 1.586;
+  --bp-sm: 600px;
+  --bp-md: 960px;
+  --dur-tap: 240ms;
+  --dur-fade: 120ms;
+  --shadow-lift: 0 1px 2px rgba(28,27,26,0.06), 0 8px 24px rgba(28,27,26,0.08);
+  --font-sans: "Readex Pro", "Noto Kufi Arabic", system-ui, sans-serif;
+}
+
+[data-theme="night"] {
+  --brand-graphite: #1C1B1A;
+  --brand-lamp: #EBA43B;
+  --brand-cloud: #F5F3EF;
+  --brand-paper: #FFFFFF;
+  --brand-stone: #6B675F;
+  --brand-ash: #A39E94;
+  --surface: #1C1B1A;
+  --surface-sunken: #141312;
+  --surface-raised: #262523;
+  --ink: #F5F3EF;
+  --ink-muted: #A39E94;
+  --line: #4A4743;
+  --line-strong: #7E7970;
+  --glow: #EBA43B;
+  --glow-edge: #EBA43B;
+  --on-glow: #1C1B1A;
+  --filament: #EBA43B;
+  --halo: #3A2E1A;
+  --positive: #6CC3D0;
+  --critical: #F28B78;
+  --focus: #F5F3EF;
+  --shadow-lift: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.35);
+  color-scheme: dark;
+}

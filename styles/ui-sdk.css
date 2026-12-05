@@ -1,0 +1,46 @@
+/* ui-sdk default styles, dressed in Lamba tokens.
+   ui-sdk ships every rule inside `@layer ui-sdk`, so Lamba's own unlayered
+   styles (tokens.css, bundle.css, base.css) always win over it. The block below
+   maps ui-sdk's --ui-* variables onto Lamba's semantic tokens so its components
+   follow Day and Night. Rules kept: no amber (primary is ink, focus is the
+   2px ink ring from base.css), Readex Pro, radii from the mark. */
+@import "@ui-sdk/core/layer.css";
+@import "@ui-sdk/core/web.css";
+
+/* Lamba's Day theme is light only. ui-sdk sets `color-scheme: light dark` on
+   :root, which would turn native controls and scrollbars dark on phones in dark
+   mode. :where() keeps this at zero specificity so [data-theme="night"] in
+   tokens.css still sets `color-scheme: dark`. */
+:where(:root) {
+  color-scheme: light;
+}
+
+/* Declared on [data-theme] too: Night is set on sections, and var() is
+   resolved where it is declared. */
+:where(:root, [data-theme]) {
+  --ui-background: var(--surface);
+  --ui-foreground: var(--ink);
+  --ui-muted: var(--surface-sunken);
+  --ui-muted-foreground: var(--ink-muted);
+  --ui-border: var(--line);
+  --ui-input: var(--line-strong);
+  --ui-primary: var(--ink);
+  --ui-primary-foreground: var(--surface);
+  --ui-destructive: var(--critical);
+  --ui-ring: var(--focus);
+  --ui-ring-border: var(--focus);
+  --ui-overlay: color-mix(in srgb, var(--surface) 70%, transparent);
+  --ui-shadow: var(--shadow-lift);
+  --ui-radius: var(--radius-md);
+  --ui-spacing: var(--space-1);
+  --ui-font-size: 0.875rem;
+  --ui-line-height: 1.5;
+  --ui-font-sans: var(--font-sans);
+}
+
+/* ui-sdk underlines bare links in a grey; Lamba links inherit their colour
+   and keep the browser's underline in the text colour. */
+a {
+  text-decoration-color: currentColor;
+  text-underline-offset: auto;
+}
